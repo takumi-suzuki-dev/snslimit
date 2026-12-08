@@ -1,4 +1,4 @@
-# 状況メモ（STATUS_FOR_MUSE.md）— snslimit
+# 状況メモ（STATUS.md）— snslimit
 
 **正は `docs/progress.md`。このファイルはその写し**（決定の詳細は `docs/decisions.md`）。食い違ったら progress.md を信じる。
 出どころの行番号は 2026-11-17 の作成時点のもの。記録に無いことは「不明」と書いた。
