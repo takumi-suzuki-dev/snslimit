@@ -151,3 +151,4 @@
 - npm audit：脆弱性22件（7 moderate、15 high）→ 10/18のライブラリ導入後は27件（10 moderate、17 high）。公開前に `npx expo install --check` 等で確認
 - 段階6の最初のプルリクで diff-tour（差分を説明付きで1手順ずつ読むツール、資料外）を試すか判断する（10/21）。使うなら「差分を読む」手順1の前に全体をつかむ用（推測）。確かめること：Windows未検証（README）、1回 $1〜1.5相当で Pro の使用量を食う、公開直後でインストールはネットのスクリプト実行（止まれ）。紹介ページ：https://jumpy-tiger-477.notion.site/diff-tour-3d5f0f5fb500837db8bd01b9fd9e584d
 - ~~テンプレート由来の LICENSE~~ → 11/25 Expo社のMITだったので _trash/ へ（.claude/settings.json は Expo公式プラグインの有効化だけ）
+- 12/8：状況メモの名前を `STATUS_FOR_MUSE.md` → `STATUS.md` に変更（Museで使っていないため。共通の CLAUDE.md の決まりも同日に変更）。CLAUDE.md の参照も直した。ブランチ chore/rename-status
